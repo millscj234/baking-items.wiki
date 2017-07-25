@@ -1,4 +1,4 @@
-| Element Label 	| Element Name 	| Mapping to DC 	| Obligation 	| Occurence 	| Vocabulary/Encoding Scheme 	| Input Guidelines 	| Examples 	|
+| Element Label 	| Element Name 	| Mapping to DC 	| Obligation 	| Occurrence 	| Vocabulary/Encoding Scheme 	| Input Guidelines 	| Examples 	|
 |---------------	|--------------	|---------------	|------------	|-----------	|----------------------------	|------------------	|----------	|
 |  	|  	|  	|  	|  	|  	|  	|  	|
 |  	|  	|  	|  	|  	|  	|  	|  	|
