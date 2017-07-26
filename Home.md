@@ -1,1 +1,4 @@
 Welcome to the baking-items wiki!
+
+The collection that we are going to house revolves around the world of baking. Baking has a long, storied history and continues to gain prominence and relevance due to shows such as The Great British Bake Off. Furthermore, baking remains important because it enables the baker to create delicious treats as well as everyday staples. Our collection is going to focus primarily on baking instruction, and as such will feature an array of items such as cookbooks,
+recipes, instructional videos found on YouTube, episodes of popular baking competition shows, as well as actual, basic baking equipment.
