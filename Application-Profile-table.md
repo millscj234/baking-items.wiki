@@ -7,9 +7,10 @@
 |bake:purpose  	|The practical purpose that a physical object serves when baking  	|dc:description  	|Conditional  	|Unbounded  	|TBD  	| The purpose differs from the manufacturer summary, and provides practice usage guidelines	|Hand Mixer- Used to mix baking ingredients to create doughs. A handheld mixer which is effective for small batches   	|
 |bake:recipes  	|The types of recipes that a physical object can be used in  	|dc: description  	|Conditional  	|Unbounded  	|TBD  	|Users should list example of items that can be created. The items are general to give the novice baker of what can be created  	|Hand Mixer- Used in Cakes, Pies, Muffins, General Recipes  	|
 | bake:purchase Location 	|Provides a url link or brick and mortar location for the purchase of collection items  	|dc:source  	|Conditional  	|Unbounded  	|TBD  	|Urls must provide a valid link, physical locations must provide the name of the store  	|Hand Mixer- https://www.amazon.com/Orblue-Pastry-Cutter-Stainless-Steel/dp/B00SHJE4XU/ref=sr_1_33?s=kitchen&amp;ie=UTF8&amp;qid=1495770707&amp;sr=1-33  	|
-|mods:titleInfo  	|The words that name the resource described  	| dc:title 	|Conditional  	|Unbounded  	|TBD  	|Users should input the title of the work, and use the subtitle subelement for any remaining portions of the title  	|<mods:title>Pastry Cutter Stainless Steel</mods:title> |
-|  	|  	|  	|  	|  	|  	|  	|  	|
-|  	|  	|  	|  	|  	|  	|  	|  	|
+|mods:titleInfo  	|The words that name the resource described  	| dc:title 	|Conditional  	|Unbounded  	|TBD  	|Users should input the title of the work, and use the mods:subtitle subelement for any remaining portions of the title  	|
+ Pastry Cutter: Stainless Steel |
+|mods:name  	|The name of the creator of an object of the author of a work  	| dc:creator 	|Conditional  	|Unbounded  	|TBD  	| Users should input the manufacturer or author of the work, and use the subelement mods:roleTerm to denote the role of the given name 	| Paul Hollywood, Host- British Baking Show 	|
+|mods:abstract  	|A brief description of a work  	| dc:description 	|Unconditional  	|Unbounded  	|TBD  	| Users should submit a brief abstract provided by the company manufacturing or producing the work 	|Follow the trials and tribulations of passionate amateur bakers whose goal is to be named the U.K.'s best. Each week, the bakers tackle a different skill, the difficulty of which increases as the competition unfolds, judged by Mary Berry and Paul Hollywood.  	|
 |  	|  	|  	|  	|  	|  	|  	|  	|
 |  	|  	|  	|  	|  	|  	|  	|  	|
 |  	|  	|  	|  	|  	|  	|  	|  	|
