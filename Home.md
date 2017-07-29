@@ -11,4 +11,4 @@ Table of Contents
 7. Application Profile Table for Top Level Elements
 8. XML Schema
 9. 14 sample records
-9a. Records crosswalked to Dublin Core
+9.2. Records crosswalked to Dublin Core
