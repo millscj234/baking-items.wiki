@@ -26,6 +26,6 @@ Table of Contents
     13. thirteen
     14. fourteen
     15. fifteen
-9.2 Records crosswalked to Dublin Core
+10. Records crosswalked to Dublin Core
     1. one
     2. two
