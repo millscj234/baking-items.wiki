@@ -1,6 +1,6 @@
-Welcome to the baking-items wiki!
+# Welcome to the baking wiki!
 
-Table of Contents
+## Table of Contents
 
 1. [Introduction & Collection Overview](https://github.com/millscj234/baking-items/wiki/1.-Introduction-&-Collection-Overview)
 2. [Potential Users](https://github.com/millscj234/baking-items/wiki/2.-Potential-Users)
@@ -10,5 +10,5 @@ Table of Contents
 6. [Functional Requirements](https://github.com/millscj234/baking-items/wiki/6.-Functional-Requirements)
 7. [Application Profile Table for Top Level Elements](https://github.com/millscj234/baking-items/wiki/7.-Application-Profile-Table-for-Top-Level-Elements)
 8. [XML Schema](https://github.com/millscj234/baking-items/wiki/8.-Schema)
-9. [14 sample records] (https://github.com/millscj234/baking-items/wiki/9.-Sample-Records)
+9. [14 sample records](https://github.com/millscj234/baking-items/wiki/9.-Sample-Records)
 10. [Records crosswalked to Dublin Core](https://github.com/millscj234/baking-items/wiki/10-Records-Crosswalked-to-DublinCore)
