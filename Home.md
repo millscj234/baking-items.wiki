@@ -10,5 +10,4 @@
 6. [Functional Requirements](https://github.com/millscj234/baking-items/wiki/6.-Functional-Requirements)
 7. [Application Profile Table for Top Level Elements](https://github.com/millscj234/baking-items/wiki/7.-Application-Profile-Table-for-Top-Level-Elements)
 8. [XML Schema](https://github.com/millscj234/baking-items/wiki/8.-Schema)
-9. [14 sample records](https://github.com/millscj234/baking-items/wiki/9.-Sample-Records)
-10. [Records crosswalked to Dublin Core](https://github.com/millscj234/baking-items/wiki/10-Records-Crosswalked-to-DublinCore)
+9. [14 sample records & records crosswalked to DublinCore](https://github.com/millscj234/baking-items/wiki/9.-Sample-Records)
