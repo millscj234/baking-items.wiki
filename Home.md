@@ -1,3 +1,5 @@
+![](https://static01.nyt.com/images/2016/12/18/dining/19VICTORIA-SPONGE-CAKE/19VICTORIA-SPONGE-CAKE-videoSixteenByNineJumbo1600.jpg)
+
 # Welcome to the baking wiki!
 
 ## Table of Contents
